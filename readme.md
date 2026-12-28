@@ -75,6 +75,7 @@ work to make it possible to use in browser because of ANSI escapes.
 - [github-readme-insight-terminal-ascii](https://github.com/seuthootDev/github-readme-insight-terminal-ascii)
 - [ASCII Images](https://ascii-images.com/)
 - [Dojutsu ASCII Wallpaper Studio](https://myasincavdar.github.io/dojutsu-ascii-wallpaper-studio/)
+- [ASCII Lab](https://asciilab.app/)
 
 ## CLI
 - [ascii-block](https://github.com/jcubic/ascii-block)
