@@ -76,6 +76,7 @@ work to make it possible to use in browser because of ANSI escapes.
 - [ASCII Images](https://ascii-images.com/)
 - [Dojutsu ASCII Wallpaper Studio](https://myasincavdar.github.io/dojutsu-ascii-wallpaper-studio/)
 - [ASCII Lab](https://asciilab.app/)
+- [puff](https://puff.blnkhz.me/)
 
 ## CLI
 - [ascii-block](https://github.com/jcubic/ascii-block)
